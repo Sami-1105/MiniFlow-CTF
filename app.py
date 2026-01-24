@@ -247,9 +247,7 @@ def how_to_play():
             <h1>How to Play – MiniFlow CTF</h1>
 
             <div class="box">
-                MiniFlow is a webhook-based automation service.
-                Your task is to test whether untrusted input can
-                affect internal workflows.
+                MiniFlow is an internal workflow automation service inspired by n8n.A public webhook endpoint is exposed to receive external events. Recently, administrators reported unauthorized workflows executing. Find the vulnerability and obtain admin access.
             </div>
 
             <h2>🎯 Objective</h2>
@@ -280,6 +278,7 @@ if __name__ == "__main__":
    
     port = int(os.environ.get("PORT", 10000))
     app.run(host="0.0.0.0", port=port)
+
 
 
 
